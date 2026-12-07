@@ -65,7 +65,6 @@ ds <- methods::new("VennDataset",
     universe_size = 10L, source_path = NULL, format = "csv")
 result <- analyze(ds)
 p <- render_network(result)
-#> Warning: data length [3] is not a sub-multiple or multiple of the number of rows [2]
 inherits(p, "ggplot")
 #> [1] TRUE
 # \donttest{

@@ -104,12 +104,12 @@ svg <- render_venn_svg(result)
 png_path <- tempfile(fileext = ".png")
 rsvg::rsvg_png(charToRaw(svg), png_path, width = 1200)
 file.size(png_path)
-#> [1] 206202
+#> [1] 206199
 
 pdf_path <- tempfile(fileext = ".pdf")
 rsvg::rsvg_pdf(charToRaw(svg), pdf_path)
 file.size(pdf_path)
-#> [1] 31926
+#> [1] 31928
 ```
 
 For a multi-page composite report (venn + upset + statistics + network +

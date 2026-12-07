@@ -21,6 +21,17 @@ the five bundled samples.
 - [`list_models()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/list_models.md)
   : List all bundled Venn diagram models
 
+## Data quality (v2.5.0)
+
+Read-only detection of duplicate items, empty cells, and case collisions
+in a parsed table, mirroring the loaders’ real dedup/skip behaviour.
+
+- [`analyze_data_quality()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/analyze_data_quality.md)
+  : Analyze a parsed table for data-quality issues
+- [`validate_dataset()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/validate_dataset.md)
+  : Load a CSV/TSV file and report data-quality issues, with an opt-in
+  warning
+
 ## Analysis
 
 Compute regions and pairwise statistics from a `VennDataset`.
@@ -76,10 +87,11 @@ webtool and Python package APIs.
 - [`union_items()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/union_items.md)
   : Items in the union of the named sets
 
-## TSV exports
+## Data exports (TSV / JSON)
 
-Byte-equivalent TSV writers for region summaries, item-membership
-matrices, and pairwise statistics tables.
+Byte-equivalent writers for region summaries, item-membership matrices,
+pairwise and one-vs-rest statistics tables, a full-result JSON export,
+and Cytoscape network exports.
 
 - [`to_region_summary_tsv()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/to_region_summary_tsv.md)
   : Write the Region Summary TSV
@@ -87,6 +99,14 @@ matrices, and pairwise statistics tables.
   : Write the Item Matrix TSV
 - [`to_statistics_tsv()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/to_statistics_tsv.md)
   : Write the pairwise Statistics TSV
+- [`to_one_vs_rest_tsv()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/to_one_vs_rest_tsv.md)
+  : Write the one-vs-rest Enrichment TSV
+- [`to_result_json()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/to_result_json.md)
+  : Write the full Venn result + statistics as canonical JSON
+- [`to_network_graphml()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/to_network_graphml.md)
+  : Write the Cytoscape GraphML network export
+- [`to_network_sif()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/to_network_sif.md)
+  : Write the Cytoscape SIF network export
 
 ## Bundle exports (v2.2.3)
 
@@ -128,10 +148,15 @@ calculations outside of
   : One-sided hypergeometric p-value (over-representation)
 - [`fold_enrichment()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/fold_enrichment.md)
   : Fold enrichment (observed / expected ratio)
+- [`fold_enrichment_ci()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/fold_enrichment_ci.md)
+  : Approximate 95% confidence interval for the fold enrichment
 - [`bh_fdr()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/bh_fdr.md)
   : Benjamini-Hochberg FDR adjustment
 - [`compute_pairwise()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/compute_pairwise.md)
   : Compute all 5 pairwise statistical tables
+- [`one_vs_rest_enrichment()`](https://zoliqua.github.io/Venn-Diagram-Lab/r/reference/one_vs_rest_enrichment.md)
+  : One-vs-rest enrichment: each set tested against the union of all
+  OTHER sets
 
 ## Area-proportional helpers
 
